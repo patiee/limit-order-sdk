@@ -23,6 +23,6 @@ export interface EIP712Object {
 export type EIP712DomainType = {
     name: string
     version: string
-    chainId: number
+    chainId: string
     verifyingContract: string
 }

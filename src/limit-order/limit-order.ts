@@ -182,7 +182,7 @@ export class LimitOrder {
         }
     }
 
-    public getTypedData(chainId: number): EIP712TypedData {
+    public getTypedData(chainId: string): EIP712TypedData {
         const domain = getLimitOrderV4Domain(chainId)
 
         return buildOrderTypedData(
@@ -194,7 +194,7 @@ export class LimitOrder {
         )
     }
 
-    public getOrderHash(chainId: number): string {
+    public getOrderHash(chainId: string): string {
         return getOrderHash(this.getTypedData(chainId))
     }
 

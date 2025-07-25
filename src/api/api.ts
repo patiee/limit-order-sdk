@@ -8,7 +8,7 @@ import {Address} from '../address'
 export class Api {
     private readonly baseUrl: string
 
-    private readonly networkId: number
+    private readonly networkId: string
 
     private readonly httpClient: HttpProviderConnector
 

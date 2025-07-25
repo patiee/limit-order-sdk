@@ -5,7 +5,7 @@ export type ApiConfig = {
     authKey: string
     httpConnector: HttpProviderConnector
     baseUrl?: string
-    networkId: number
+    networkId: string
 }
 
 export type LimitOrderApiItem = {

@@ -18,7 +18,7 @@ export function getOrderHash(data: EIP712TypedData): string {
 }
 
 export function buildOrderTypedData(
-    chainId: number,
+    chainId: string,
     verifyingContract: string,
     name: string,
     version: string,
@@ -45,7 +45,7 @@ export function getDomainSeparator(
     )
 }
 
-export function getLimitOrderV4Domain(chainId: number): EIP712DomainType {
+export function getLimitOrderV4Domain(chainId: string): EIP712DomainType {
     return {
         name: LimitOrderV4TypeDataName,
         version: LimitOrderV4TypeDataVersion,
